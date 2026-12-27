@@ -1,4 +1,4 @@
-
+HI EVERYONE 😊
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&center=true&vCenter=true&width=600&lines=Hi+there+%F0%9F%91%8B%2C+I'm+Anuj+Diwakar!;Full-Stack+%26+AI%2FML+Developer;Building+MindPulse+(React+%2B+PyTorch);DSA+%26+Graphs+in+C%2B%2B" alt="Typing SVG" />
 </p>
