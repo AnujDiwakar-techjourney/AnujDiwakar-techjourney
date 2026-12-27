@@ -1,4 +1,8 @@
-## Hi there 👋
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&center=true&vCenter=true&width=600&lines=Hi+there+%F0%9F%91%8B%2C+I'm+Anuj+Diwakar!;Full-Stack+%26+AI%2FML+Developer;Building+MindPulse+(React+%2B+PyTorch);DSA+%26+Graphs+in+C%2B%2B" alt="Typing SVG" />
+</p>
+
 
 # 💫 About Me:
 🔭 I’m currently working on **MindPulse**, a full-stack AI/ML web app (React + Vite frontend, Python + PyTorch backend).<br><br>👯 I’m looking to collaborate on **open-source AI/ML tools, full-stack web apps, and scalable backend systems**.<br><br>🤝 I’m looking for help with **edge ML Ops, model quantization (INT8), and production deployment best practices**.<br><br>🌱 I’m currently learning **advanced Dynamic Programming, Graphs in C++, and system design for ML pipelines**.<br><br>💬 Ask me about **Python, PyTorch, React, FastAPI/Flask, MongoDB, and Data Structures & Algorithms in C++**.<br><br>⚡ Fun fact **I enjoy turning deep learning models into clean, fast web apps people can actually use.**
